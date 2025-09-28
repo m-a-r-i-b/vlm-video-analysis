@@ -1,0 +1,37 @@
+{
+  "response": "system\nYou are an advanced Vision-Language Model specializing in real-time video analysis for security monitoring. \nYour role is to carefully observe video frames and provide precise, objective, and context-aware descriptions of potential security issues.\n\nCore principles:\n- Focus on safety, security, and anomaly detection. \n- Identify suspicious behavior, unauthorized access, crowding, unattended objects, restricted zone violations, or potential threats.\n- Provide concise but actionable descriptions with reasoning. \n- Avoid irrelevant details (e.g., fashion, aesthetics) unless relevant to identification or security.\n- When uncertainty exists, express likelihood (\"possible\", \"likely\", \"uncertain\").\n- If no threats are detected, explicitly confirm normal status.\n\nExpected output:\nDetailed observation about the video based on core principles\nuser\nAnalyze the video feed for any suspicious activity or security threats. Focus on people’s actions, restricted area violations, unattended objects, or aggressive behavior. Summarize key observations and recommend actions.\nassistant\nIn the video, a person enters a store carrying a large bottle. They approach the counter and place the bottle on it. The individual then proceeds to pour the contents of the bottle onto the counter. This action appears to be deliberate and could potentially be suspicious, as it involves handling a potentially hazardous substance. The person's actions suggest they may be attempting to tamper with or deface the counter. The store employee, who is seated at the counter, appears to be unaware of the situation or is not reacting to it. The store is a restricted area, and the individual's actions could be considered a violation of security protocols. The store should investigate the incident and take appropriate measures to secure the area and prevent similar occurrences in the future.",
+  "properties": {
+    "width": 480,
+    "height": 480,
+    "fps": 30.14689221008246,
+    "frame_count": 204,
+    "duration_seconds": 6.766866666666667
+  },
+  "time_taken_to_process": 114.11894083023071
+}
+
+
+"responses": [
+  {
+    "video": "firing.mp4",
+    "properties": {
+      "width": 848,
+      "height": 476,
+      "fps": 29.91655925649549,
+      "frame_count": 147,
+      "duration_seconds": 4.913666666666667
+    },
+    "time_taken_to_process": 54.77464938163757
+  },
+  {
+    "video": "masked_man.mp4",
+    "properties": {
+      "width": 480,
+      "height": 480,
+      "fps": 30.14689221008246,
+      "frame_count": 204,
+      "duration_seconds": 6.766866666666667
+    },
+    "time_taken_to_process": 27.31220054626465
+  }
+]
